@@ -10,6 +10,8 @@ dependencies:
   flutter:
     sdk: flutter
   http: ^1.2.1
+  # [CORREÇÃO — Problema 5] pacote adicionado para cache de imagens de rede
+  cached_network_image: ^3.3.1
 
 flutter:
   uses-material-design: true
